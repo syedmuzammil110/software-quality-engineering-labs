@@ -1,0 +1,12 @@
+
+============================================================
+Exercise 3 - Registration Form Basics
+============================================================
+Verifying entered values:
+  firstName   : 'Hassan'  -> OK
+  lastName    : 'Raza'  -> OK
+  userEmail   : 'hassan.raza@example.com'  -> OK
+  userNumber  : '0300123456'  -> OK
+  gender      : Male selected = True
+[screenshot] Lab-03/Output/screenshots/task-03-registration-filled.png
+Browser closed.

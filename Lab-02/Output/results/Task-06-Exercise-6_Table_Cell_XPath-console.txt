@@ -1,0 +1,11 @@
+
+============================================================
+Exercise 6 - Locate a Table Cell with XPath
+============================================================
+XPath        : (//table)[1]//tr[3]/td[2]
+Cell tag     : td
+Cell text    : 'Francisco Chang'
+
+Located the 2nd <td> inside the 3rd <tr> successfully.
+[screenshot] Lab-02/Output/screenshots/task-06-table-cell-xpath.png
+Browser closed.

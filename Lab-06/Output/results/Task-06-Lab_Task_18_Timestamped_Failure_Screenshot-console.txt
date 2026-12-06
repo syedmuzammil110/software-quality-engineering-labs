@@ -1,0 +1,18 @@
+[timestamped failure screenshot] /Users/ranazaeem/rana/UNI/Lab-06/Output/screenshots/task-18-failure-20261206-130435.png
+
+[STDERR]
+test_expected_title_contains_python (__main__.TimestampedFailureTest.test_expected_title_contains_python) ... ok
+test_intentional_failure_on_wrong_title (__main__.TimestampedFailureTest.test_intentional_failure_on_wrong_title) ... FAIL
+
+======================================================================
+FAIL: test_intentional_failure_on_wrong_title (__main__.TimestampedFailureTest.test_intentional_failure_on_wrong_title)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/ranazaeem/rana/UNI/Lab-06/Tasks/Task-06-Lab_Task_18_Timestamped_Failure_Screenshot/test_timestamped_failure.py", line 40, in test_intentional_failure_on_wrong_title
+    self.assertIn("Python", self.driver.title, "Intentional failure to trigger timestamped capture")
+AssertionError: 'Python' not found in 'Example Domain' : Intentional failure to trigger timestamped capture
+
+----------------------------------------------------------------------
+Ran 2 tests in 2.332s
+
+FAILED (failures=1)

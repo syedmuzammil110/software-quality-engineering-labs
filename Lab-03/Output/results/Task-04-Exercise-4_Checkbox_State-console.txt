@@ -1,0 +1,11 @@
+
+============================================================
+Exercise 4 - Checkbox State Verification
+============================================================
+Initial state       : False
+After first click   : True
+After second click  : False
+
+Checkbox returned to its original state.
+[screenshot] Lab-03/Output/screenshots/task-04-checkbox-toggle.png
+Browser closed.

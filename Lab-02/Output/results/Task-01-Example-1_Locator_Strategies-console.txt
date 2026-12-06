@@ -1,0 +1,9 @@
+
+============================================================
+Lab 02 - Example 1: ID / Tag / CSS locators
+============================================================
+Found by ID       : id='fname' placeholder=''
+Found by TAG_NAME : 610 anchor elements
+Found by CSS      : value = 'Submit'
+[screenshot] Lab-02/Output/screenshots/task-01-example1-locators.png
+Browser closed.

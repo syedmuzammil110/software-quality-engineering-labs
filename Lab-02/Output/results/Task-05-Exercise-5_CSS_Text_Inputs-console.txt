@@ -1,0 +1,19 @@
+
+============================================================
+Exercise 5 - Text Inputs with CSS Selector
+============================================================
+Number of input[type="text"] elements: 12
+  1. id='tnb-google-search-input' name='' placeholder='Search...'
+  2. id='filter-tutorials-input' name='' placeholder='Filter...'
+  3. id='filter-references-input' name='' placeholder='Filter...'
+  4. id='filter-exercises-input' name='' placeholder='Filter...'
+  5. id='filter-certified-input' name='' placeholder='Filter...'
+  6. id='filter-services-input' name='' placeholder='Filter...'
+  7. id='fname' name='fname' placeholder=''
+  8. id='lname' name='lname' placeholder=''
+  9. id='' name='fname' placeholder=''
+  10. id='' name='lname' placeholder=''
+  11. id='' name='firstname' placeholder=''
+  12. id='' name='lastname' placeholder=''
+[screenshot] Lab-02/Output/screenshots/task-05-css-text-inputs.png
+Browser closed.

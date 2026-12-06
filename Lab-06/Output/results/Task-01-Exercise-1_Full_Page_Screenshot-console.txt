@@ -1,0 +1,9 @@
+
+============================================================
+Lab 06 - Exercise 1: Full Page / Browser Screenshot
+============================================================
+[screenshot] Lab-06/Output/screenshots/task-01-wikipedia-fullpage.png
+File exists : True  Size: 154050 bytes
+Base64 data length : 205400 chars
+PNG byte length    : 154050 bytes
+Browser closed.

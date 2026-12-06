@@ -1,0 +1,15 @@
+
+============================================================
+Exercise 4 - Browser History
+============================================================
+Opened -> Welcome to Python.org
+Opened -> Wikipedia
+Opened -> W3Schools Online Web Tutorials
+
+After back() x2 -> Title: Welcome to Python.org
+[screenshot] Lab-01/Output/screenshots/task-04-after-two-backs.png
+After forward() -> Title: Wikipedia
+[screenshot] Lab-01/Output/screenshots/task-04-after-forward.png
+
+History navigation behaved as expected.
+Browser closed.

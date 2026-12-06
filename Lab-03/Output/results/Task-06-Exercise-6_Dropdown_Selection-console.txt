@@ -1,0 +1,10 @@
+
+============================================================
+Exercise 6 - Dropdown Selection
+============================================================
+Available options: ['Please select an option', 'Option 1', 'Option 2']
+select_by_visible_text('Option 1') -> 'Option 1'
+select_by_index(2)                 -> 'Option 2'
+select_by_value('1')               -> 'Option 1'
+[screenshot] Lab-03/Output/screenshots/task-06-dropdown.png
+Browser closed.

@@ -1,0 +1,11 @@
+
+============================================================
+Lab 06 - Task 16: Screenshots of Three Websites
+============================================================
+https://www.python.org -> title: 'Welcome to Python.org'
+[screenshot] Lab-06/Output/screenshots/task-16-python-org.png
+https://www.wikipedia.org -> title: 'Wikipedia'
+[screenshot] Lab-06/Output/screenshots/task-16-wikipedia.png
+https://example.com -> title: 'Example Domain'
+[screenshot] Lab-06/Output/screenshots/task-16-example-com.png
+Browser closed.

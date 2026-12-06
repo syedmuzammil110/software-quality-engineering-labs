@@ -1,0 +1,11 @@
+
+============================================================
+Exercise 5 - Refresh Verification
+============================================================
+Title before refresh : Welcome to Python.org
+[screenshot] Lab-01/Output/screenshots/task-05-before-refresh.png
+Title after refresh  : Welcome to Python.org
+[screenshot] Lab-01/Output/screenshots/task-05-after-refresh.png
+
+Title remained the same before and after refresh: True
+Browser closed.

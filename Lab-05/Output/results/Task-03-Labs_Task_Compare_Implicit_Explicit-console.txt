@@ -1,0 +1,14 @@
+
+============================================================
+Lab 05 - Comparison: Implicit vs Explicit Wait
+============================================================
+[retry 1/3] https://demoqa.com/dynamic-properties -> TimeoutException
+[retry 1/3] https://demoqa.com/dynamic-properties -> TimeoutException
+Implicit wait (find_element) time : 5.01s
+Explicit wait (visibility_of) time: 5.11s
+
+Observation:
+- Both waits block until the delayed element is ready.
+- Implicit wait applies globally to every find_element call, which can slow the whole suite.
+- Explicit wait targets one condition and returns as soon as it is met (or visibility is reached).
+- Mixing both in one test makes total timing unpredictable, so prefer explicit waits.

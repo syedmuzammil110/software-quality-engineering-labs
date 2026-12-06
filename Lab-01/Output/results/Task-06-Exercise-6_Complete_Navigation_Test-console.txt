@@ -1,0 +1,19 @@
+
+============================================================
+Exercise 6 - Complete Navigation Test
+============================================================
+Site 1 -> Title: Welcome to Python.org
+Site 1 -> URL  : https://www.python.org/
+[screenshot] Lab-01/Output/screenshots/task-06-site-one.png
+
+Site 2 -> Title: Wikipedia
+Site 2 -> URL  : https://www.wikipedia.org/
+[screenshot] Lab-01/Output/screenshots/task-06-site-two.png
+
+After back()    -> Title: Welcome to Python.org
+[screenshot] Lab-01/Output/screenshots/task-06-after-back.png
+After forward() -> Title: Wikipedia
+After refresh() -> Title: Wikipedia
+[screenshot] Lab-01/Output/screenshots/task-06-after-refresh.png
+
+Browser closed with quit().

@@ -1,0 +1,14 @@
+
+============================================================
+Lab 07 - Task 19: Required Fields Empty -> Error Messages
+============================================================
+Validation state after empty submit:
+  First Name     id=firstName   border=rgb(220, 53, 69)       flagged=True
+  Last Name      id=lastName    border=rgb(220, 53, 69)       flagged=True
+  Mobile Number  id=userNumber  border=rgb(220, 53, 69)       flagged=True
+
+Form submitted successfully (modal shown): False
+Result: submission blocked and invalid fields highlighted (PASS).
+[screenshot] Lab-07/Output/screenshots/task-19-empty-form-errors.png
+Report written to Output/results/task-19-validation-report.txt
+Browser closed.

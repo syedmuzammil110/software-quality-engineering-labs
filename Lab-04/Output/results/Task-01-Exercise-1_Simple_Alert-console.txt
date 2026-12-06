@@ -1,0 +1,8 @@
+
+============================================================
+Lab 04 - Exercise 1: Simple Alert
+============================================================
+Alert text: 'You clicked a button'
+Alert accepted (OK).
+[screenshot] Lab-04/Output/screenshots/task-01-simple-alert.png
+Browser closed.

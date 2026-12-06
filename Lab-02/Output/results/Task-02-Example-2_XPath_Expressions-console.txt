@@ -1,0 +1,10 @@
+
+============================================================
+Lab 02 - Example 2: XPath expressions
+============================================================
+XPath attribute    : //input[@id="fname"] -> ''
+XPath text()       : 'HTML Forms'
+XPath contains()   : ''
+XPath parent-child : 8 input elements inside forms
+[screenshot] Lab-02/Output/screenshots/task-02-example2-xpath.png
+Browser closed.

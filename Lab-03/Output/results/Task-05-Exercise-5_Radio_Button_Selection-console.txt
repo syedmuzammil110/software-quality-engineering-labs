@@ -1,0 +1,11 @@
+
+============================================================
+Exercise 5 - Radio Button Selection
+============================================================
+Gender radio options found: 3
+After selecting 'Male'  : [True, False, False]
+After selecting 'Female': [False, True, False]
+
+Only one option in the group remains selected.
+[screenshot] Lab-03/Output/screenshots/task-05-radio-selection.png
+Browser closed.

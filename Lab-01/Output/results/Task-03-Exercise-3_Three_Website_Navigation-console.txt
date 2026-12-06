@@ -1,0 +1,19 @@
+
+============================================================
+Exercise 3 - Three Website Navigation
+============================================================
+[1] URL   : https://www.python.org/
+[1] Title : Welcome to Python.org
+[2] URL   : https://www.wikipedia.org/
+[2] Title : Wikipedia
+[3] URL   : https://example.com/
+[3] Title : Example Domain
+[screenshot] Lab-01/Output/screenshots/task-03-third-site.png
+
+After back() #1 -> Title: Wikipedia
+After back() #2 -> Title: Welcome to Python.org
+[screenshot] Lab-01/Output/screenshots/task-03-after-back.png
+After forward() -> Title: Wikipedia
+[screenshot] Lab-01/Output/screenshots/task-03-after-forward.png
+
+Browser closed with quit().

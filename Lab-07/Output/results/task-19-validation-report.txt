@@ -1,0 +1,6 @@
+Lab 07 - Task 19 Empty Form Validation
+
+First Name: flagged_invalid=True
+Last Name: flagged_invalid=True
+Mobile Number: flagged_invalid=True
+form_submitted=False

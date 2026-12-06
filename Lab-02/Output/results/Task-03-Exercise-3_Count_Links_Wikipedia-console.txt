@@ -1,0 +1,13 @@
+
+============================================================
+Exercise 3 - Count Links on Wikipedia
+============================================================
+Total anchor (<a>) elements found: 384
+First 5 link texts:
+  - 'English\n7,267,000+ articles'
+  - '日本語\n1,528,000+ 記事'
+  - 'Deutsch\n3.168.000+ Artikel'
+  - 'Русский\n2 130 000+ статей'
+  - 'Français\n2\u202f790\u202f000+ articles'
+[screenshot] Lab-02/Output/screenshots/task-03-wikipedia-links.png
+Browser closed.

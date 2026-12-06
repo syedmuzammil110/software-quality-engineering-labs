@@ -1,0 +1,15 @@
+
+============================================================
+Lab 07 - Task 20: Phone Field Rejects Letters?
+============================================================
+type='text' maxlength='10'
+Typed 'abcdefghij' -> field value: 'abcdefghij'
+Alphabetic characters accepted by the field: True
+
+DEFECT FOUND: the phone field accepts alphabetic input.
+It is only constrained by maxlength=10 and does not enforce numeric-only input.
+
+Typed '0300123456' -> field value: '0300123456' (numeric OK: True)
+Report written to Output/results/task-20-phone-report.txt
+[screenshot] Lab-07/Output/screenshots/task-20-phone-field.png
+Browser closed.

@@ -1,0 +1,15 @@
+
+============================================================
+Lab 07 - Exercise 2: Email Format Validation
+============================================================
+Field type attribute: 'text'
+Email: notanemail      -> Validation: 'Please match the requested format.'
+Email: missing@        -> Validation: 'Please match the requested format.'
+Email: @nodomain.com   -> Validation: 'Please match the requested format.'
+Email: user@.com       -> Validation: 'Please match the requested format.'
+[screenshot] Lab-07/Output/screenshots/task-02-invalid-email.png
+Email: test@example.com -> Validation: ''
+
+Valid email passes browser format validation.
+[screenshot] Lab-07/Output/screenshots/task-02-valid-email.png
+Browser closed.

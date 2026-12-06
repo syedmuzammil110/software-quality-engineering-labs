@@ -1,0 +1,9 @@
+
+============================================================
+Lab 04 - Exercise 3: Prompt Dialog
+============================================================
+Prompt message : 'Please enter your name'
+Entered        : 'Hassan Raza'
+Prompt response: 'You entered Hassan Raza'
+[screenshot] Lab-04/Output/screenshots/task-03-prompt-result.png
+Browser closed.

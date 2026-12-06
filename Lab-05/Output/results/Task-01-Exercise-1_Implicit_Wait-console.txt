@@ -1,0 +1,8 @@
+
+============================================================
+Lab 05 - Exercise 1: Implicit Wait
+============================================================
+Button located   : 'Will enable 5 seconds'
+Implicit wait took approximately 0.02s for the button to exist
+[screenshot] Lab-05/Output/screenshots/task-01-implicit-wait.png
+Browser closed.

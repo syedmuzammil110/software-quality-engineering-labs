@@ -1,0 +1,10 @@
+
+============================================================
+Lab 07 - Exercise 1: Required Field Validation
+============================================================
+Border color BEFORE submit: rgb(222, 226, 230)
+Border color AFTER submit : rgb(220, 53, 69)
+Field highlighted as invalid (red): True
+Required <input> elements: 6
+[screenshot] Lab-07/Output/screenshots/task-01-required-field-validation.png
+Browser closed.

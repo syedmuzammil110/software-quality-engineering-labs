@@ -1,0 +1,8 @@
+
+============================================================
+Lab 06 - Task 17: Header Section Screenshot
+============================================================
+Header element: <header> size={'height': 586, 'width': 1440}
+[screenshot] Lab-06/Output/screenshots/task-17-header-section.png
+File exists: True  Size: 110851 bytes
+Browser closed.

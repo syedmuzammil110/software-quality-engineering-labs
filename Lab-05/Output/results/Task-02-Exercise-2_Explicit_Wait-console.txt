@@ -1,0 +1,9 @@
+
+============================================================
+Lab 05 - Exercise 2: Explicit Wait (Expected Conditions)
+============================================================
+Button clickable after 5.21s: 'Will enable 5 seconds'
+Button clicked after it became clickable.
+Color-change element visible after 0.01s: 'Color Change'
+[screenshot] Lab-05/Output/screenshots/task-02-explicit-wait.png
+Browser closed.

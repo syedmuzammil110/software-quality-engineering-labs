@@ -1,0 +1,12 @@
+
+============================================================
+Exercise 4 - Locate a Username Field (3 strategies)
+============================================================
+1) By.ID           -> tag=input, name=username
+2) By.NAME         -> id=username
+3) By.CSS_SELECTOR -> placeholder=''
+4) By.XPATH        -> type=text
+
+All four strategies resolved to the same element.
+[screenshot] Lab-02/Output/screenshots/task-04-username-field.png
+Browser closed.

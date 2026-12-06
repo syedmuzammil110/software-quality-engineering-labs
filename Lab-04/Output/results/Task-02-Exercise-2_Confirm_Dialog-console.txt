@@ -1,0 +1,11 @@
+
+============================================================
+Lab 04 - Exercise 2: Confirm Dialog
+============================================================
+Confirm text : 'Do you confirm action?'
+Confirm dismissed (Cancel).
+Page result  : 'You selected Cancel'
+[screenshot] Lab-04/Output/screenshots/task-02-confirm-dismissed.png
+After accept : 'You selected Ok'
+[screenshot] Lab-04/Output/screenshots/task-02-confirm-accepted.png
+Browser closed.

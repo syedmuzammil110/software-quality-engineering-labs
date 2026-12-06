@@ -1,0 +1,7 @@
+Lab 07 - Task 20 Phone Alpha Test
+
+type=text
+maxlength=10
+value_after_letters='abcdefghij'
+letters_accepted=True
+result=FAIL - phone field accepts letters

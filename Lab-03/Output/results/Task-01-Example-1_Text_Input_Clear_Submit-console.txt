@@ -1,0 +1,10 @@
+
+============================================================
+Lab 03 - Example 1: Text Input, Clear, Submit
+============================================================
+Typed first query : 'Selenium WebDriver tutorial'
+After clear/retype: 'Software Quality Engineering'
+[screenshot] Lab-03/Output/screenshots/task-01-search-field.png
+Results page title: https://www.google.com/search?q=Software+Quality+Engineering&sca_esv=078e9acacd317dfb&sxsrf=AKL5yDhpD8QjDSPZtK8d9JkkyjN4LMzR6Q%3A1796544089767&source=hp&ei=WRYVa5z5LN2KmLQPy_LGmQo&iflsig=AHSINFcAAAAAaxUkaSS1lrmmO-N0SCS2BTKY-siAClCy&ved=2ahUKEwjciauiqL6YAxVdBYYAHUu5MaMQ4dUDegQIARAM&uact=5&oq=Software+Quality+Engineering&gs_lp=Egdnd3Mtd2l6IhxTb2Z0d2FyZSBRdWFsaXR5IEVuZ2luZWVyaW5nSGpQAFgncAB4AJABAJgBAKABAKoBALgBA8gBAPgBAZgCAKACAJgDAJIHAKAHALIHALgHAMIHAMgHAIAIAQ&sclient=gws-wiz&sei=WxYVa5jPJcvEp84Ps-6zaQ
+[screenshot] Lab-03/Output/screenshots/task-01-results-page.png
+Browser closed.

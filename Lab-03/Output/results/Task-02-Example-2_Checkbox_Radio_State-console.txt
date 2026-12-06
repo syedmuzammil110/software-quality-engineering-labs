@@ -1,0 +1,9 @@
+
+============================================================
+Lab 03 - Example 2: Checkboxes and Radio Buttons
+============================================================
+Selected before click: False
+Selected after click : True
+Radio 'Male' selected: True
+[screenshot] Lab-03/Output/screenshots/task-02-checkbox-radio.png
+Browser closed.

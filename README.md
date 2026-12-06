@@ -1,8 +1,8 @@
 # Software Quality Engineering Labs
 
 **Course:** Software Quality Engineering (SQE)
-**Student Name:** Syed Muzammil Mahdi
-**Registration Number:** `BSE-24F-636`
+**Student Name:** Yasir Khalid 
+**Registration Number:** `BSE-24F-652`
 **Semester:** `5-B`  **Section:** `Evening`
 **Lab Instructor:** Hassan Raza ([GitHub](https://github.com/Hassan-Raza0))
 
